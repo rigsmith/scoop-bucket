@@ -1,8 +1,8 @@
 {
-    "version": "1.30.1",
+    "version": "1.30.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.1/rigsmith_1.30.1_windows_amd64.zip",
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.2/rigsmith_1.30.2_windows_amd64.zip",
             "bin": [
                 "rig.exe",
                 "shiprig.exe",
@@ -10,10 +10,10 @@
                 "codexrig.exe",
                 "changerig.exe"
             ],
-            "hash": "c471b4d803d9ada6d23de8d724af22a293994647117a67fa3811732e8b046af2"
+            "hash": "044b510be8c7f3c3ba22cf8ebc169221402f28547fe34ea4304fef674444d46d"
         },
         "arm64": {
-            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.1/rigsmith_1.30.1_windows_arm64.zip",
+            "url": "https://github.com/rigsmith/rigsmith/releases/download/v1.30.2/rigsmith_1.30.2_windows_arm64.zip",
             "bin": [
                 "rig.exe",
                 "shiprig.exe",
@@ -21,7 +21,7 @@
                 "codexrig.exe",
                 "changerig.exe"
             ],
-            "hash": "7dc0cc5e47c39a4f302bb1a44a395c573dac01afcfc712012903d9a824657661"
+            "hash": "bff9049829cd1013536f2054820153ac2171a9f1727b3fbc061ce000c669b3b4"
         }
     },
     "homepage": "https://rigsmith.dev",
